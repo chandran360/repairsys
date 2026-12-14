@@ -2,6 +2,7 @@ import './globals.css';
 import type { Metadata } from 'next';
 import { Space_Grotesk, Inter } from 'next/font/google';
 import { AuthProvider } from '@/providers/AuthProvider';
+import RavenChatWidget from '@/components/site/RavenChatWidget';
 
 const spaceGrotesk = Space_Grotesk({
   subsets: ['latin'],
@@ -69,6 +70,7 @@ export default function RootLayout({
         <AuthProvider>
           {children}
         </AuthProvider>
+        <RavenChatWidget />
       </body>
     </html>
   );
